@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Shopify & WooCommerce Store Leads & App-Stack Sample Dataset",
+  "type": "object",
+  "properties": {
+    "domain": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Domain",
+      "description": "Field `domain` from corporate-ecommerce-brand-database.",
+      "example": "coaxshop.hu"
+    },
+    "brand_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Brand Name",
+      "description": "Field `brand_name` from corporate-ecommerce-brand-database.",
+      "example": "Coaxshop"
+    },
+    "platform": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Platform",
+      "description": "Field `platform` from corporate-ecommerce-brand-database.",
+      "example": "woocommerce"
+    },
+    "business_model": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Business Model",
+      "description": "Field `business_model` from corporate-ecommerce-brand-database.",
+      "example": "OWN_BRAND_DTC"
+    },
+    "sub_niche": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Sub Niche",
+      "description": "Field `sub_niche` from corporate-ecommerce-brand-database.",
+      "example": "Electronics & Gadgets"
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Confidence",
+      "description": "Field `confidence` from corporate-ecommerce-brand-database.",
+      "example": 0.9
+    },
+    "app_stack_json": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "App Stack Json",
+      "description": "Field `app_stack_json` from corporate-ecommerce-brand-database.",
+      "example": "[\"ActiveCampaign\", \"Drip\", \"Freshdesk\", \"Google Analytics 4\", \"Google Tag Manager\", \"Hotjar\", \"Intercom\", \"Klaviyo\", \"Mailchimp\", \"Meta Pixel\", \"Microsoft Clarity\", \"PayPal\", \"Pinterest Tag\", \"Snap Pixel\", \"Tidio\", \"TikTok Pixel\", \"Trustpilot\", \"Yoast SEO\", \"Zendesk\"]"
+    },
+    "app_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "App Count",
+      "description": "Field `app_count` from corporate-ecommerce-brand-database.",
+      "example": 19
+    },
+    "currency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Currency",
+      "description": "Field `currency` from corporate-ecommerce-brand-database.",
+      "example": "EUR"
+    },
+    "country_hint": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Country Hint",
+      "description": "Field `country_hint` from corporate-ecommerce-brand-database.",
+      "example": "IT"
+    },
+    "verified_corporate": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Verified Corporate",
+      "description": "Field `verified_corporate` from corporate-ecommerce-brand-database.",
+      "example": 1
+    },
+    "legal_entity_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Legal Entity Name",
+      "description": "Field `legal_entity_name` from corporate-ecommerce-brand-database.",
+      "example": "Rakotrade Ltd"
+    },
+    "legal_entity_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Legal Entity Type",
+      "description": "Field `legal_entity_type` from corporate-ecommerce-brand-database.",
+      "example": "Ltd."
+    },
+    "has_b2b_signals": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Has B2B Signals",
+      "description": "Field `has_b2b_signals` from corporate-ecommerce-brand-database.",
+      "example": 0
+    },
+    "has_dropship_signals": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Has Dropship Signals",
+      "description": "Field `has_dropship_signals` from corporate-ecommerce-brand-database.",
+      "example": 0
+    },
+    "crawl_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Crawl Id",
+      "description": "Field `crawl_id` from corporate-ecommerce-brand-database.",
+      "example": "CC-MAIN-2026-47"
+    }
+  },
+  "required": [
+    "domain"
+  ]
+}

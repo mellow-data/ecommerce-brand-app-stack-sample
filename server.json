@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mellow-data/corporate-ecommerce-brand-database",
+  "description": "Query verified Shopify and WooCommerce store leads, corporate role emails, and SaaS app stacks.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/mellow-data/ecommerce-brand-app-stack-sample",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mrTHhreuuBNgcAaIQ.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your Apify API token (`Bearer <APIFY_TOKEN>`).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Apify Standby - corporate-ecommerce-brand-database",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://mrTHhreuuBNgcAaIQ.apify.actor/query",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer YOUR_APIFY_TOKEN"
+          },
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "bodyType": "raw",
+        "contentType": "application/json",
+        "data": "{\"platforms\": [\"shopify\"], \"verifiedCorporateOnly\": true, \"maxItems\": 25}",
+        "parseResponse": true
+      }
+    }
+  ]
+}
