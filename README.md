@@ -1,10 +1,16 @@
+<p align="center">
+  <img src="https://mellowdata.net/logo.png" alt="Mellow Data logo" width="72" height="72">
+</p>
+
 # Shopify & WooCommerce Store Leads & App-Stack Sample Dataset
 
 Sample of corporate Shopify and WooCommerce storefronts with detected SaaS app stacks (Klaviyo, Gorgias, Recharge, Triple Whale), business-model classification (OWN_BRAND_DTC, B2B_WHOLESALE, DROPSHIPPER), and legal-entity designators.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live production database (**30,330 records** as of 2026-12-01).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**30,330 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
 
-**Full live API and MCP Server on Apify:** [https://apify.com/mellowbot/corporate-ecommerce-brand-database](https://apify.com/mellowbot/corporate-ecommerce-brand-database) ($1 / 1,000 records)
+**Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net](https://mellowdata.net) (`https://api.mellowdata.net/v1/brands` | `https://api.mellowdata.net/mcp`)
+
+**Apify Store Actor:** [https://apify.com/mellowbot/corporate-ecommerce-brand-database](https://apify.com/mellowbot/corporate-ecommerce-brand-database) ($1 / 1,000 records)
 
 ## Common Use Cases
 
@@ -80,3 +86,7 @@ curl -X POST "https://mrTHhreuuBNgcAaIQ.apify.actor/query" \
 - Apify Store Actor & Interactive Input UI: https://apify.com/mellowbot/corporate-ecommerce-brand-database
 - Apify LLM Markdown Spec (for Clay Sculptor / agents): https://apify.com/mellowbot/corporate-ecommerce-brand-database.md
 - Apify MCP Server Registry: https://mcp.apify.com?tools=mellowbot/corporate-ecommerce-brand-database
+- Mellow Data Portal & Direct API Keys: https://mellowdata.net
+- Direct Edge REST Endpoint: `https://api.mellowdata.net/v1/brands` (health: `https://api.mellowdata.net/v1/health`)
+- Direct Remote MCP Endpoint: `https://api.mellowdata.net/mcp`
+- Support: `hello@mellowdata.net`
